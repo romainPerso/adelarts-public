@@ -37,9 +37,15 @@ flowchart TD
 
 What I enjoy most about this change is being able to think out loud again. I know where to find my ideas and I can finish the comparison in front of me. Sometimes the outcome of a session is a decision to keep what we already have.
 
-## How we got back to the cat’s mouth
+## The case of the cat’s missing mouth
 
-We wanted to know whether smaller labels would let us keep more detail. Claude prepared two versions of four drawings. In nine of twelve close-ups I preferred the more detailed version. The folds in a garment, for instance, looked sharper.
+| Original image | Without the finishing layer | With the finishing layer |
+|:---:|:---:|:---:|
+| ![Tabby cat with a distinct mouth below its nose](visuels/chat-source.jpg) | ![The nose is visible but the mouth blends into the fur](visuels/chat-sans.jpg) | ![A stroke defines the mouth and highlights return to the eyes](visuels/chat-avec.jpg) |
+
+*Look just below the nose. In the middle, the mouth has disappeared. On the right, a single stroke brings it back. Both versions use the same regions and palette.*
+
+Before trying this layer, we wanted to know whether smaller labels would let us keep more detail. Claude prepared two versions of four drawings. In nine of twelve close-ups I preferred the more detailed version. The folds in a garment, for instance, looked sharper.
 
 Reviewing the findings with ChatGPT brought me back to what had bothered me in the first place. **The cat still had no recognizable mouth.** The new version would have asked the painter to fill in 127 extra regions across the four drawings without solving that problem.
 

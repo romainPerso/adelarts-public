@@ -37,9 +37,15 @@ flowchart TD
 
 Le changement que j’apprécie le plus, c’est de pouvoir à nouveau réfléchir à voix haute. Je sais où retrouver mes idées et je peux terminer la comparaison que j’ai sous les yeux. Une session peut aussi se conclure par la décision de garder l’existant.
 
-## Le jour où on est revenus à la bouche du chat
+## Le cas de la bouche du chat
 
-On cherchait à savoir si des repères plus compacts permettaient de conserver davantage de détails. Claude avait préparé deux versions de quatre dessins. Sur neuf des douze agrandissements, j’ai préféré la plus détaillée. Les plis d’un vêtement, par exemple, étaient plus précis.
+| Image d’origine | Sans calque de finition | Avec calque de finition |
+|:---:|:---:|:---:|
+| ![Chat tigré, bouche dessinée sous le nez](visuels/chat-source.jpg) | ![Le nez reste visible mais la bouche se confond avec le pelage](visuels/chat-sans.jpg) | ![Un trait redessine la bouche et les yeux retrouvent leurs reflets](visuels/chat-avec.jpg) |
+
+*Regardez juste sous le nez. Au centre, la bouche a disparu. À droite, un seul trait suffit à la redessiner. Les deux versions utilisent le même découpage et la même palette.*
+
+Avant d’essayer ce calque, on cherchait à savoir si des repères plus compacts permettaient de conserver davantage de détails. Claude avait préparé deux versions de quatre dessins. Sur neuf des douze agrandissements, j’ai préféré la plus détaillée. Les plis d’un vêtement, par exemple, étaient plus précis.
 
 En faisant le bilan avec ChatGPT, je suis revenu à ce qui m’avait gêné dès le début. **Le chat n’avait toujours pas de bouche reconnaissable.** Cette variante aurait demandé au peintre de remplir 127 zones supplémentaires sur les quatre dessins, sans avoir résolu ce problème.
 
