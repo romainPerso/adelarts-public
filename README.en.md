@@ -6,7 +6,7 @@ I’m building a Python tool that turns illustrations into printable paint-by-nu
 
 | Original illustration | Numbered pattern | Digital color preview |
 |:---:|:---:|:---:|
-| <img alt="Original portrait with a blonde fringe" src="visuels/zoom0.jpg" width="270"> | <img alt="Numbered outlines before painting" src="visuels/zoom1.png" width="270"> | <img alt="The portrait in 24 colors" src="visuels/zoom2.png" width="270"> |
+| <a href="visuels/original.jpg"><img alt="Original portrait with a blonde fringe" src="visuels/zoom0.jpg" width="270"></a> | <a href="visuels/page1.png"><img alt="Numbered outlines before painting" src="visuels/zoom1.png" width="270"></a> | <a href="visuels/page2.png"><img alt="The portrait in 24 colors" src="visuels/zoom2.png" width="270"></a> |
 
 ## Contents
 

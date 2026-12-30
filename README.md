@@ -6,7 +6,7 @@ Je développe en Python un outil qui transforme une illustration en patron de pe
 
 | Illustration d’origine | Patron numéroté | Aperçu en couleur |
 |:---:|:---:|:---:|
-| <img alt="Visage illustré avec une frange blonde" src="visuels/zoom0.jpg" width="270"> | <img alt="Contours et numéros avant la peinture" src="visuels/zoom1.png" width="270"> | <img alt="Le même visage en 24 couleurs" src="visuels/zoom2.png" width="270"> |
+| <a href="visuels/original.jpg"><img alt="Visage illustré avec une frange blonde" src="visuels/zoom0.jpg" width="270"></a> | <a href="visuels/page1.png"><img alt="Contours et numéros avant la peinture" src="visuels/zoom1.png" width="270"></a> | <a href="visuels/page2.png"><img alt="Le même visage en 24 couleurs" src="visuels/zoom2.png" width="270"></a> |
 
 ## Sommaire
 
