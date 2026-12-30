@@ -1,12 +1,18 @@
 [Contents](README.en.md) · [The product](projet.en.md) · [Working with AI](methode.en.md) · [Français](etudes.md)
 
-# From early experiments to pattern design
+# Mathematical precision and artistic judgment
 
-I’m building the engine that turns illustrations into PDF patterns in Python. Before deciding which outlines to simplify, I wanted to see what image analysis could tell us about the subject.
+Which change does more harm to a portrait? Shifting the color of a large patch of sky slightly, or erasing the tiny stroke that lifts the corner of a mouth?
 
-## Which details should survive?
+Measured by area, the sky wins by a mile. Look at the face, though, and an entire smile may be gone. **Deciding what to measure is already an artistic choice.**
 
-In my early experiments I used AI to explore two questions. What stands out from the background? Which details could change the character’s expression if they disappeared?
+This is one of the challenges I enjoy most about Adelarts. Building the engine in Python means putting words to what I intuitively see in a picture, then working out which parts the software can check.
+
+## How do I turn an expression into measurable criteria?
+
+Take this hooded character. I want to preserve the intensity of his gaze and the seriousness of his expression. What gives me that impression? I look at the angle of the eyebrows, the contrast in the eyes and the curve of the mouth.
+
+In my early AI experiments, I explored two ways of reading this illustration.
 
 | Illustration | Estimated depth | Areas of interest |
 |:---:|:---:|:---:|
@@ -14,11 +20,21 @@ In my early experiments I used AI to explore two questions. What stands out from
 
 The middle view separates the character from the street. Inside the hood, everything is white. The view on the right picks out the eyes and mouth. **Depth alone cannot tell me what matters visually.** These studies helped me decide what to look for when reviewing patterns.
 
-## Two decisions from review
+I can now ask more precise questions. Can I still distinguish the iris from the pupil after reducing the palette? How much of the line of the mouth survives in the PDF? These checks give me clues about what changed. Then I look at the whole portrait at print size. Does the character still look at me the same way?
+
+## When a useful rule erases an essential detail
+
+On the [cat portrait](methode.en.md#the-case-of-the-cats-missing-mouth), I tapered the ends of the mouth to blend the line into the fur. A rule designed to prevent shapes too thin to paint erased most of my edit during export.
+
+I had to decide where that rule belonged. I kept it for shapes the software proposes on its own. When I deliberately draw a fine tip by hand, I want it to survive in the pattern.
+
+**Measurement became a way to protect an artistic choice.** The check now compares the outline in the PDF with my original stroke. I decide whether the mouth looks natural. Once I’ve made that call, the software can verify that it preserved my drawing.
+
+## Two more trade-offs
 
 ### 1 · Bring back the blonde hair within the same palette budget
 
-Back to the opening portrait. In the center panel, the hair of the character on the right blends into her forehead. I asked for the distinction to be restored within the same 24-color limit.
+In the illustration on the [home page](README.en.md), two similar shades play very different roles. In the center panel, the hair of the character on the right blends into her forehead. I asked for the distinction to be restored within the same 24-color limit.
 
 ![Source illustration, initial version and revised version](visuels/palette.jpg)
 

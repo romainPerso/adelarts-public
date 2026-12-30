@@ -20,6 +20,6 @@ Comment j’ai appris à garder mes idées sans changer de priorité à chaque f
 
 ### 03 · [Dans les coulisses des essais visuels](etudes.md)
 
-Des cartes de profondeur aux expressions du visage, avec un blond disparu et trois systèmes de repérage comparés sur 3 736 zones.
+Comment traduire une intention artistique en critères mesurables ? Du regard d’un personnage au choix des couleurs, les essais montrent où le calcul aide et où je dois trancher.
 
 **Décembre 2026 · Prototype** · [Me contacter sur LinkedIn](https://www.linkedin.com/in/rmoussac/)

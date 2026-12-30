@@ -20,6 +20,6 @@ How I learned to keep new ideas without constantly changing priorities, and why 
 
 ### 03 · [Inside the visual experiments](etudes.en.md)
 
-Depth, facial expressions, a lost shade of blonde and a test of three labeling systems across 3,736 regions.
+How do I turn an artistic intention into something I can measure? From a character’s gaze to the choice of colors, these trials show where the numbers help and where I have to make the call.
 
 **December 2026 · Prototype** · [Contact me on LinkedIn](https://www.linkedin.com/in/rmoussac/)

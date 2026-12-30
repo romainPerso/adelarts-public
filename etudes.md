@@ -1,12 +1,18 @@
 [Sommaire](README.md) · [Le projet](projet.md) · [Le travail avec l’IA](methode.md) · [English](etudes.en.md)
 
-# Des premiers essais à la conception du patron
+# Entre précision mathématique et justesse artistique
 
-Je développe en Python le moteur qui transforme l’illustration en patron PDF. Avant de décider quels contours simplifier, j’ai voulu comprendre ce que l’analyse d’image pouvait nous apprendre sur le sujet.
+Quelle erreur dénature le plus un portrait ? Changer légèrement la couleur d’une grande partie du ciel ou effacer le petit trait qui relève le coin d’une bouche ?
 
-## Que faut-il préserver dans une image ?
+Si je mesure la surface modifiée, le ciel l’emporte largement. Si je regarde le visage, c’est peut-être tout un sourire qui a disparu. **Le choix de ce que je mesure est déjà une décision artistique.**
 
-Dès les premiers essais, j’ai utilisé l’IA pour explorer deux questions. Quels éléments se détachent du fond ? Quels détails risquent de changer l’expression du personnage s’ils disparaissent ?
+C’est l’une des difficultés qui me plaisent le plus dans Adelarts. Pour développer le moteur en Python, je dois mettre des mots sur ce que je perçois intuitivement dans une image, puis chercher ce que le logiciel peut en vérifier.
+
+## Comment traduire une expression en critères mesurables ?
+
+Prenons ce personnage à capuche. Je veux conserver l’intensité de son regard et le sérieux de son expression. Qu’est-ce qui me donne cette impression ? Je regarde l’inclinaison des sourcils, le contraste des yeux et la courbe de la bouche.
+
+Lors des premiers essais avec l’IA, j’ai exploré deux façons de lire cette illustration.
 
 | Illustration | Profondeur estimée | Zones d’attention |
 |:---:|:---:|:---:|
@@ -14,11 +20,21 @@ Dès les premiers essais, j’ai utilisé l’IA pour explorer deux questions. Q
 
 La vue du milieu sépare bien le personnage de la rue. À l’intérieur de la capuche, tout est blanc. La vue de droite fait ressortir les yeux et la bouche. **La profondeur seule ne dit pas ce qui mérite de rester visible.** Ces vues d’étude m’ont aidé à préciser les critères de revue des patrons.
 
-## Deux décisions prises en revue
+Je peux alors poser des questions plus précises. Une fois la palette réduite, l’iris se distingue-t-il encore de la pupille ? Quelle longueur de la ligne de la bouche retrouve-t-on dans le PDF ? Ces vérifications donnent des indices sur ce qui a changé. Je reviens ensuite au portrait entier, à sa taille d’impression. Est-ce que ce personnage me regarde toujours de la même façon ?
+
+## Quand une règle utile efface un détail essentiel
+
+Sur le [portrait du chat](methode.md#le-cas-de-la-bouche-du-chat), j’ai aminci les extrémités de la bouche pour que le trait se fonde dans la fourrure. Une règle conçue pour éviter les formes trop fines à peindre a fait disparaître presque toute ma retouche à l’exportation.
+
+Il a fallu décider où appliquer cette règle. Je la garde pour les formes que le logiciel propose seul. Quand je dessine une pointe fine à la main, je veux la retrouver telle quelle dans le patron.
+
+**La mesure m’a alors servi à protéger un choix artistique.** Le contrôle compare désormais le contour du PDF à mon tracé d’origine. C’est à moi de juger si la bouche paraît naturelle. Une fois ce choix fait, le logiciel peut vérifier qu’il l’a respecté.
+
+## Deux autres arbitrages
 
 ### 1 · Retrouver le blond sans ajouter de peinture
 
-Revenons au portrait du début. Au centre, la frange du personnage de droite se confond avec le front. J’ai demandé de rétablir la séparation en gardant la limite de 24 couleurs.
+Sur l’illustration de la [page d’accueil](README.md), deux teintes proches jouent des rôles très différents. Au centre, la frange du personnage de droite se confond avec le front. J’ai demandé de rétablir la séparation en gardant la limite de 24 couleurs.
 
 ![Illustration initiale, première version puis version corrigée](visuels/palette.jpg)
 
