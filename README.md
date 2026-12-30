@@ -2,7 +2,11 @@
 
 **Romain Moussac** · Développeur full-stack senior, spécialisé en front-end · [English](README.en.md) · [Mon parcours et Praxora](https://github.com/romainPerso/praxora-public)
 
-La **peinture par numéros** consiste à remplir les zones d’un dessin en suivant un nuancier. Chaque numéro désigne une couleur. Sur ce visage, le **14** correspond au blond des cheveux et le **13** à la peau.
+## Comment fonctionne la peinture par numéros ?
+
+On commence avec un dessin à imprimer, le **patron**. Des contours le divisent en zones. À chaque numéro correspond une teinte dans le **nuancier**, la liste des couleurs à préparer avant de peindre.
+
+Sur ce portrait, on peut commencer par le **14**. On prend le blond indiqué dans le nuancier et on remplit toutes les zones portant ce numéro. On passe ensuite au **13** pour la peau. Peu à peu, les numéros disparaissent sous la peinture et le visage prend forme.
 
 | Patron à imprimer · détail | Aperçu des couleurs |
 |:---:|:---:|
@@ -10,13 +14,41 @@ La **peinture par numéros** consiste à remplir les zones d’un dessin en suiv
 
 [Voir le patron A4 entier](visuels/page1.png) · [Voir l’aperçu complet en 24 couleurs](visuels/page2.png)
 
-## Ce que je veux rendre possible
+## Quel patron ai-je envie de proposer avec Adelarts ?
 
-Je développe en Python un outil qui transforme une illustration en patron PDF à imprimer chez soi. Je veux qu’on reconnaisse une expression à l’échelle de la page et qu’on puisse, une fois le pinceau en main, peindre les détails qui lui donnent vie.
+Je veux que la personne qui choisit une illustration puisse en faire un tableau qu’elle reconnaîtra avec plaisir, avec les peintures dont elle dispose et le temps qu’elle souhaite y consacrer. Pour concevoir le patron, je dois répondre à trois questions.
 
-Regardez le petit **1 bleu** près de la bouche. Il désigne la fine bande blanche du sourire. La zone est si fine qu’il faut suivre un trait pour savoir où peindre. Sur une page entière, chaque renvoi de ce type demande un effort de lecture supplémentaire.
+### Peut-on le peindre confortablement ?
 
-## Que faut-il préserver dans une image ?
+Sur un écran, on peut agrandir un œil autant qu’on veut. Sur une feuille A4, il faut faire tenir le blanc de l’œil, l’iris et la pupille dans quelques millimètres. Chaque zone doit être facile à retrouver, assez large pour y poser la pointe du pinceau et séparée de sa voisine par un contour lisible.
+
+Sur le patron ci-dessus, cherchez le petit **1 bleu** près de la bouche. Il désigne la fine bande blanche du sourire. Faute de place, le numéro est déporté et un trait le relie à sa zone. On suit ce trait sans difficulté une fois. Si le geste se répète des dizaines de fois, on passe une partie de la séance à déchiffrer le dessin.
+
+### À quoi tient la ressemblance avec l’original ?
+
+Élargir les petites zones ou les regrouper facilite la peinture. Mais que se passe-t-il si la bande blanche du sourire disparaît ? Quelques coups de pinceau en moins peuvent suffire à changer l’expression du personnage.
+
+À l’inverse, peindre séparément chaque petite variation de bleu dans un ciel peut demander beaucoup de patience pour une différence à peine visible une fois le tableau accroché. **Je préfère réserver les gestes les plus précis aux détails qui font qu’on reconnaît le sujet.**
+
+### Combien de pots faut-il prévoir ?
+
+Chaque teinte supplémentaire peut demander l’achat d’un pot ou la préparation d’un mélange. Si ce mélange sert à plusieurs endroits du tableau, il faut aussi en préparer assez ou savoir le reproduire à la séance suivante. Tout le monde n’a pas une étagère entière de peintures à disposition.
+
+Une palette courte limite ces préparatifs. Elle oblige aussi à choisir quelles nuances conserver. Sur [l’illustration entière](visuels/page2.png), je peux accepter de perdre une nuance de vert sur la brochette. Si le blond des cheveux se confond avec la peau, c’est la forme du visage qui change.
+
+**Le nombre de couleurs et la difficulté du dessin sont deux choses différentes.** Un ciel en six grandes bandes de couleur peut être plus facile à peindre qu’un feuillage composé de cent petites zones avec seulement deux verts.
+
+## Donner le choix avant d’imprimer
+
+À terme, je souhaite réunir dans un même PDF plusieurs versions d’une illustration, chacune avec son aperçu et son nuancier. On pourrait par exemple comparer une version à **24 couleurs** et une autre à **36**, voir ce que les douze teintes supplémentaires apportent au portrait, puis décider si le résultat justifie de préparer davantage de teintes.
+
+Pour faire ce choix, il faut aussi voir le patron à sa taille d’impression. L’aperçu montre ce qu’on peut espérer obtenir. Le patron révèle le travail que cela représente.
+
+## Des premiers essais à la conception du patron
+
+Je développe en Python le moteur qui transforme l’illustration en patron PDF. Avant de décider quels contours simplifier, j’ai voulu comprendre ce que l’analyse d’image pouvait nous apprendre sur le sujet.
+
+### Que faut-il préserver dans une image ?
 
 Dès les premiers essais, j’ai utilisé l’IA pour explorer deux questions. Quels éléments se détachent du fond ? Quels détails risquent de changer l’expression du personnage s’ils disparaissent ?
 
