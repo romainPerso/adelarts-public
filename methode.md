@@ -2,52 +2,50 @@
 
 # De Praxora à Adelarts · Comment je pilote le travail avec l’IA
 
-Sur Adelarts, j’ai préféré la version la plus détaillée sur neuf des douze agrandissements que j’ai comparés. **J’ai pourtant choisi de garder la version la plus simple.** Pour comprendre cette décision, il faut revenir à une question que je me pose avant de lancer un développement. Qu’est-ce qui, une fois la feuille imprimée, vaudra vraiment le temps de la personne qui peint ?
+À un moment, je n’arrivais plus à suivre mes propres idées. Je pouvais commencer la journée avec une priorité claire, ouvrir le dernier dessin produit par Adelarts et trouver trois autres choses à essayer. Par peur d’en oublier une, j’en parlais tout de suite à Claude.
+
+Claude me conseillait sur la manière de les réaliser. Mais en lui soumettant chaque idée à mesure qu’elle me venait, je donnais parfois à une réflexion à voix haute le poids d’une consigne. À force de changer de direction, je perdais de vue ce qu’on cherchait à vérifier au départ.
+
+C’est pour ça que j’ai fait entrer ChatGPT dans le pilotage d’Adelarts. **J’avais besoin de pouvoir garder une idée sans en faire la prochaine priorité du projet.**
 
 ## Ce que j’ai appris sur Praxora
 
-Sur [Praxora](https://github.com/romainPerso/praxora-public/blob/main/methode/travailler-avec-l-ia.md), je travaillais déjà avec Claude sur les choix d’architecture, l’implémentation et les tests. Je gardais une trace des demandes dans des tickets, des décisions dans un registre et du travail réalisé dans un journal de session. Pour les audits importants, je sollicitais aussi ChatGPT afin de confronter deux lectures du même problème.
+Sur [Praxora](https://github.com/romainPerso/praxora-public/blob/main/methode/travailler-avec-l-ia.md), je travaillais déjà avec Claude sur l’architecture, le développement et les tests. Les tickets, le registre des décisions et le journal de session me permettaient de retrouver ce qu’on avait décidé et pourquoi. Pour les audits importants, je demandais aussi un second avis à ChatGPT.
 
-J’ai conservé ce cadre. Avec Adelarts, une difficulté supplémentaire est vite apparue. Je pouvais avoir plusieurs améliorations prêtes à essayer et manquer de temps pour les juger. Une bouche qui disparaît, une couleur qui manque ou un contour trop dur demandent chacun une comparaison visuelle. Pendant ce temps, chaque discussion fait naître de nouvelles idées.
+J’ai repris ces habitudes sur Adelarts. Je savais retrouver une décision passée, mais il me restait à faire le tri entre toutes les décisions possibles. Quand plusieurs améliorations attendaient déjà mon avis, fallait-il vraiment en lancer une de plus ?
 
-J’ai donc fait intervenir ChatGPT plus tôt. **Le second avis ponctuel est devenu un travail régulier de préparation et de suivi du produit.**
+## Qui garde le fil du projet ?
 
-## Trois rôles et une décision qui m’appartient
+J’ai confié à ChatGPT un rôle de **Product Manager**. Avant chaque session, il reprend le dernier bilan, les questions ouvertes et les idées mises de côté. Il me recommande une priorité et m’explique ce qu’on devrait pouvoir décider à la fin de la session. Je peux discuter cette proposition avant de m’engager.
 
-| Rôle | Responsabilité sur Adelarts |
-|---|---|
-| **Moi · Romain Moussac** | Je définis la direction du produit et les exigences artistiques. Je choisis la priorité, j’essaie les outils et je décide si le résultat mérite d’être retenu. |
-| **ChatGPT · Product Manager** | Il relit le bilan précédent, propose une priorité, prépare les critères d’évaluation et signale les conclusions que les résultats ne permettent pas de tirer. |
-| **Claude · Lead Developer** | Il choisit l’approche technique dans le cadre convenu, réalise les essais, teste les changements et documente les limites rencontrées. |
+**Claude, dans le rôle de Lead Developer**, choisit la manière d’aborder le problème. Il peut contester une piste, proposer une expérience plus simple ou signaler qu’on s’éloigne de l’objectif. Il réalise les essais et documente aussi ce qui n’a pas fonctionné.
 
-Je fais circuler les conclusions entre les deux assistants. Une fiche d’objectif précise la question à trancher. Le journal de session conserve ce qui a été fait. Le tableau de suivi distingue ce qui fonctionne techniquement, ce qui a été intégré et ce que j’ai effectivement validé.
+**Je garde la direction du produit et le jugement artistique.** Je valide l’objectif, j’essaie les outils et je compare les dessins. C’est à moi de décider si une amélioration mérite le travail supplémentaire qu’elle demandera à la personne qui peint.
 
-## Comment se déroule une session ?
+## Que devient une idée en cours de route ?
 
 ```mermaid
 flowchart TD
-    A["ChatGPT propose une priorité"] --> B["Je fixe l’objectif et les critères"]
-    B --> C["Claude prépare les essais et les contrôles"]
-    C --> D["Je compare les résultats"]
-    D --> E["ChatGPT examine les écarts et les limites"]
-    E --> F{"Ma décision"}
-    F -->|Gain utile| G["Retenir la modification"]
-    F -->|Doute précis| H["Demander une vérification"]
-    H --> C
-    F -->|Gain insuffisant| I["Conserver la version actuelle"]
-    G --> J["Consigner la décision et clore la session"]
-    I --> J
+    A["Je propose une idée"] --> B{"Aide-t-elle à répondre à la question en cours ?"}
+    B -->|Oui| C["Claude évalue son intérêt pour l’essai"]
+    B -->|Non| D["L’idée rejoint le carnet"]
+    C --> E["Je juge le résultat de la session"]
+    D --> E
+    E --> F["Au bilan, ChatGPT revoit les priorités et les idées en attente"]
+    F --> G["Je choisis la prochaine priorité"]
 ```
 
-Je tiens à pouvoir dire « on pourrait essayer… » sans que cette phrase déclenche un développement. Par exemple, j’ai trouvé certains traits du museau d’un chat un peu trop contrastés. L’idée de les atténuer a été consignée. D’abord, je veux savoir si je peux corriger le dessin facilement avec l’éditeur existant.
+Le changement que j’apprécie le plus, c’est de pouvoir à nouveau réfléchir à voix haute. Je sais où retrouver mes idées et je peux terminer la comparaison que j’ai sous les yeux. Une session peut aussi se conclure par la décision de garder l’existant.
 
-## Pourquoi j’ai refusé les 127 zones supplémentaires
+## Le jour où on est revenus à la bouche du chat
 
-Sur quatre illustrations, Claude a préparé deux variantes que j’ai comparées sans connaître leur identité. Sur les gros plans, je préférais souvent le surcroît de précision des plis d’un vêtement. Sur les dessins entiers, je ne voyais plus d’avantage. Et le chat n’avait toujours pas de bouche reconnaissable.
+On cherchait à savoir si des repères plus compacts permettaient de conserver davantage de détails. Claude avait préparé deux versions de quatre dessins. Sur neuf des douze agrandissements, j’ai préféré la plus détaillée. Les plis d’un vêtement, par exemple, étaient plus précis.
 
-En reprenant les résultats avec ChatGPT, j’ai mis ce gain en regard de l’effort demandé. La version plus détaillée ajoutait 127 zones à peindre au total. Le nombre de repères qu’il fallait suivre à l’aide d’un trait passait de 14 à 32. J’ai conservé le découpage existant et choisi d’évaluer une autre piste déjà disponible, le calque de finition.
+En faisant le bilan avec ChatGPT, je suis revenu à ce qui m’avait gêné dès le début. **Le chat n’avait toujours pas de bouche reconnaissable.** Cette variante aurait demandé au peintre de remplir 127 zones supplémentaires sur les quatre dessins, sans avoir résolu ce problème.
 
-C’est la partie du travail que j’aime le plus. Je peux partir d’une remarque toute simple, « il manque la bouche du chat », comparer deux réponses au même problème et revenir au dessin pour décider. Cette fois, quelques traits de finition ont rétabli la ligne de la bouche du personnage à capuche et redessiné le museau du chat. Il reste à éprouver ces gestes au pinceau.
+J’ai gardé le découpage existant. Pour la session suivante, on a ressorti un outil qui attendait encore mon avis, le calque de finition. Cette fois, la question était précise. Quelques traits posés à la fin suffiraient-ils à retrouver l’expression du chat ?
+
+À l’écran, oui. J’ai aussitôt eu une nouvelle idée pour mieux fondre ces traits dans la fourrure. On l’a notée. **La prochaine séance servira d’abord à voir si je peux obtenir le résultat voulu avec l’éditeur dont je dispose déjà.**
 
 ---
 

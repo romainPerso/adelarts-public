@@ -16,7 +16,7 @@ How paint by numbers works and why fidelity, brush control and the cost of buyin
 
 ### 02 · [From Praxora to Adelarts · How I work with AI](methode.en.md)
 
-How I share product planning with ChatGPT and technical leadership with Claude, and why I turned down a change I preferred in nine out of twelve close-ups.
+How I learned to keep new ideas without constantly changing priorities, and why I asked ChatGPT to manage product planning alongside Claude’s technical work.
 
 ### 03 · [Inside the visual experiments](etudes.en.md)
 

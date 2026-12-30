@@ -2,52 +2,50 @@
 
 # From Praxora to Adelarts · How I lead development with AI
 
-In nine out of twelve close-ups, I preferred the more detailed version. **I still chose the simpler design.** The reason comes down to a question I ask before development starts. Once the pattern is on paper, what will actually be worth the painter’s time?
+At one point, I couldn’t keep up with my own ideas. I’d start the day with a clear priority, open the latest drawing from Adelarts and spot three more things to try. Afraid I’d forget one, I’d bring them all up with Claude straight away.
+
+Claude would advise me on how to approach them. But by sharing every thought as it occurred to me, I sometimes made thinking out loud sound like an instruction. As we kept changing direction, I was losing sight of the question we’d set out to answer.
+
+That’s why I brought ChatGPT into the day-to-day management of Adelarts. **I needed a way to keep an idea without making it the project’s next priority.**
 
 ## What I learned on Praxora
 
-On [Praxora](https://github.com/romainPerso/praxora-public/blob/main/methode/travailler-avec-l-ia.md), I already worked with Claude on architecture, implementation and testing. I tracked requests in issues, recorded decisions and kept a session journal. For larger audits I also asked ChatGPT for a second opinion so I could compare two readings of the same problem.
+On [Praxora](https://github.com/romainPerso/praxora-public/blob/main/methode/travailler-avec-l-ia.md), I already worked with Claude on architecture, development and testing. Issues, a decision log and a session journal helped me trace what we’d decided and why. I also asked ChatGPT for a second opinion on major audits.
 
-I kept that structure. Adelarts brought a new challenge. Changes could be ready to try faster than I could evaluate them. A missing mouth, a lost color and a harsh outline each require a visual comparison. Meanwhile, every discussion generates new ideas.
+I brought those habits to Adelarts. I could look up a past decision, but I still had to sort through all the possible next steps. When several changes were already waiting for my review, did it make sense to start another one?
 
-So I brought ChatGPT in earlier. **An occasional second opinion grew into an ongoing product management role.**
+## Who keeps track of the bigger picture?
 
-## Three roles and a decision I own
+I gave ChatGPT the role of **Product Manager**. Before each session, it reviews the previous findings, open questions and ideas we’ve set aside. It recommends one priority and explains what we should be able to decide by the end of the session. I can challenge that recommendation before committing to it.
 
-| Role | Responsibility on Adelarts |
-|---|---|
-| **Me · Romain Moussac** | I set the product direction and artistic standards, choose the priority, try the tools and decide which results to keep. |
-| **ChatGPT · Product Manager** | Reviews the last session, proposes a priority, drafts evaluation criteria and flags conclusions the evidence cannot support. |
-| **Claude · Lead Developer** | Chooses the technical approach within the agreed scope, runs experiments, tests changes and documents limitations. |
+**Claude, acting as Lead Developer**, chooses how to tackle the problem. It can challenge an approach, suggest a simpler experiment or flag that we’re drifting away from the goal. It runs the trials and documents what didn’t work as well as what did.
 
-I carry the findings between the two assistants. A brief states the question we need to answer. A journal records the work. The product tracker distinguishes what works technically, what has been merged and what I have personally approved.
+**I own product direction and artistic judgment.** I approve the goal, try the tools and compare the drawings. It’s my call whether an improvement is worth the extra work it asks of the painter.
 
-## Inside a session
+## What happens when I have an idea mid-session?
 
 ```mermaid
 flowchart TD
-    A["ChatGPT proposes a priority"] --> B["I set the goal and criteria"]
-    B --> C["Claude prepares trials and checks"]
-    C --> D["I compare the results"]
-    D --> E["ChatGPT reviews discrepancies and limitations"]
-    E --> F{"My decision"}
-    F -->|Useful gain| G["Accept the change"]
-    F -->|Specific doubt| H["Request a check"]
-    H --> C
-    F -->|Limited benefit| I["Keep the current version"]
-    G --> J["Record the decision and close the session"]
-    I --> J
+    A["I suggest an idea"] --> B{"Does it help answer the current question?"}
+    B -->|Yes| C["Claude assesses its value for the trial"]
+    B -->|No| D["We record it for later"]
+    C --> E["I evaluate the session’s results"]
+    D --> E
+    E --> F["ChatGPT revisits priorities and deferred ideas"]
+    F --> G["I choose the next priority"]
 ```
 
-I want to be able to say “we could try…” without triggering a development task. For example, I thought some lines on a cat’s muzzle looked too harsh. We recorded the idea of softening them. First, I want to find out how easily I can fix the drawing with the existing editor.
+What I enjoy most about this change is being able to think out loud again. I know where to find my ideas and I can finish the comparison in front of me. Sometimes the outcome of a session is a decision to keep what we already have.
 
-## Why I turned down 127 extra regions
+## How we got back to the cat’s mouth
 
-Claude prepared two versions of four illustrations. I compared them without knowing which was which. In close-ups I often liked the sharper folds in a garment. At page scale I saw no advantage. And the cat still had no recognizable mouth.
+We wanted to know whether smaller labels would let us keep more detail. Claude prepared two versions of four drawings. In nine of twelve close-ups I preferred the more detailed version. The folds in a garment, for instance, looked sharper.
 
-Reviewing the results with ChatGPT, I weighed the gain against the work involved. The more detailed version added 127 regions across the four illustrations. The number of labels that needed a line pointing to their region rose from 14 to 32. I kept the original layout and chose to evaluate an existing alternative, the finishing layer.
+Reviewing the findings with ChatGPT brought me back to what had bothered me in the first place. **The cat still had no recognizable mouth.** The new version would have asked the painter to fill in 127 extra regions across the four drawings without solving that problem.
 
-This is the part I enjoy most. I can start with a simple observation like “the cat’s mouth is missing,” compare two ways to address it and go back to the drawing to decide. This time a few finishing strokes brought back the line of the hooded character’s mouth and defined the cat’s muzzle. I still need to try those strokes with a brush.
+I kept the existing layout. For the next session we revisited a tool that was still waiting for my review, the finishing layer. This time we had a specific question. Could a few final strokes bring back the cat’s expression?
+
+On screen, yes. I immediately had an idea for blending those strokes into the fur. We wrote it down. **First, I’ll use the next session to see whether I can get the result I want with the editor I already have.**
 
 ---
 

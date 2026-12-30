@@ -16,7 +16,7 @@ Le principe de la peinture par numéros et les compromis entre la fidélité à 
 
 ### 02 · [De Praxora à Adelarts, comment je travaille avec l’IA](methode.md)
 
-Pourquoi j’ai confié à ChatGPT un rôle de Product Manager et à Claude celui de Lead Developer. Et comment j’ai décidé d’écarter une variante que j’avais préférée sur neuf agrandissements sur douze.
+Comment j’ai appris à garder mes idées sans changer de priorité à chaque fois, et pourquoi j’ai confié le suivi du produit à ChatGPT en complément du travail technique de Claude.
 
 ### 03 · [Dans les coulisses des essais visuels](etudes.md)
 
