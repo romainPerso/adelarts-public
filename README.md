@@ -2,11 +2,11 @@
 
 **Romain Moussac** · Développeur full-stack senior, spécialisé en front-end · [English](README.en.md) · [Mon parcours et Praxora](https://github.com/romainPerso/praxora-public)
 
-Je développe en Python un outil qui transforme une illustration en patron de peinture par numéros à imprimer chez soi. Sur ce dessin, le **14** désigne le blond des cheveux et le **13** la peau. Il a suffi que ces deux couleurs se confondent pour changer tout le visage.
+Je développe en Python un outil qui transforme une illustration en patron de peinture par numéros à imprimer chez soi.
 
-| Patron à imprimer · détail | Aperçu des couleurs |
-|:---:|:---:|
-| <img alt="Le front porte le numéro 13 et la frange le 14" src="visuels/zoom1.png" width="270"> | <img alt="Le même visage avec la frange blonde et les yeux turquoise" src="visuels/zoom2.png" width="270"> |
+| Illustration d’origine | Patron numéroté | Aperçu en couleur |
+|:---:|:---:|:---:|
+| <img alt="Visage illustré avec une frange blonde" src="visuels/zoom0.jpg" width="270"> | <img alt="Contours et numéros avant la peinture" src="visuels/zoom1.png" width="270"> | <img alt="Le même visage en 24 couleurs" src="visuels/zoom2.png" width="270"> |
 
 ## Sommaire
 

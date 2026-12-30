@@ -48,6 +48,10 @@ En attendant de tester les impressions Adelarts, j’ai repris mes pinceaux sur 
 
 **Décembre 2026 · Prototype en développement.** Les aperçus couleur sont numériques. La validation sur imprimante domestique et les essais de peinture sur les patrons Adelarts restent à faire.
 
+## Le patron A4 en entier
+
+[![Patron numéroté complet avec les deux personnages sous les branches fleuries](visuels/page1.png)](visuels/page1.png)
+
 ---
 
 Suite → [Le travail avec l’IA](methode.md)

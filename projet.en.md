@@ -48,6 +48,10 @@ While waiting to test Adelarts prints, I tried acrylics on a page from a commerc
 
 **December 2026 · Prototype in development.** The color previews are digital. Home printing and painting trials on Adelarts patterns are still ahead.
 
+## The full A4 pattern
+
+[![Full numbered drawing of two characters beneath flowering branches](visuels/page1.png)](visuels/page1.png)
+
 ---
 
 Next → [Working with AI](methode.en.md)

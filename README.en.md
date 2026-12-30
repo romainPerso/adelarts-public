@@ -2,11 +2,11 @@
 
 **Romain Moussac** · Senior full-stack developer specializing in front-end engineering · [Français](README.md) · [Background and Praxora](https://github.com/romainPerso/praxora-public)
 
-I’m building a Python tool that turns illustrations into printable paint-by-number patterns. In the example below, **14** is the blonde hair and **13** is the skin. Losing the distinction between those two colors changed the entire face.
+I’m building a Python tool that turns illustrations into printable paint-by-number patterns.
 
-| Printable pattern · close-up | Color preview |
-|:---:|:---:|
-| <img alt="The forehead is marked 13 and the fringe 14" src="visuels/zoom1.png" width="270"> | <img alt="The same face with blonde hair and turquoise eyes" src="visuels/zoom2.png" width="270"> |
+| Original illustration | Numbered pattern | Digital color preview |
+|:---:|:---:|:---:|
+| <img alt="Original portrait with a blonde fringe" src="visuels/zoom0.jpg" width="270"> | <img alt="Numbered outlines before painting" src="visuels/zoom1.png" width="270"> | <img alt="The portrait in 24 colors" src="visuels/zoom2.png" width="270"> |
 
 ## Contents
 
